@@ -25,15 +25,45 @@
 
 ### `about`
 
-| 구분 | 내용 | 기간 |
-|:--|:--|:--|
-| 🏫 **Education** | 대구대학교 AI학과 | `2020.02 – 2027.02` 졸업 예정 |
-| | Chichester College 어학연수 | `2025.09 – 2025.12` |
-| 👷 **Experience** | 멋쟁이사자처럼 대학 14기 | `2026.04 – 현재` |
-| | 42 Gyeongsan 1기 본과정 | `2024.02 – 2025.02` |
-| 🏆 **Awards** | LINC 3.0 캡스톤디자인 경진대회 [우수상](https://github.com/user-attachments/assets/1529da5a-d1fb-489d-8b72-994438ade410) | `2024` |
-| | IT·공학대전 학생작품 경진대회 [장려상](https://github.com/user-attachments/assets/b091e997-6b09-4df9-b71e-1c87718fdbc4) | `2025` |
-| | 블레이버스 MVP 개발 해커톤 [서울 본선 진출 · 최종 발표](https://github.com/user-attachments/assets/85695049-9aba-42b2-9c18-dd8234bb09ff) | `2026` |
+<br/>
+
+<table>
+  <tr>
+    <td align="center" width="50%">
+
+**🏫 Education**
+
+| 학교 | 기간 | 비고 |
+|:---:|:---:|:---:|
+| [대구대학교 AI학과](https://www.daegu.ac.kr/main) | `2020.02 — NOW` | ... |
+| [치체스터 컬리지](https://www.chichester.ac.uk) | `2025.9 - 2025.12` | 어학연수 |
+
+  </td>
+  <td align="center" width="50%">
+
+**👷 Experience**
+
+| 기관명 | 기간 | 비고 |
+|:---:|:---:|:---:|
+| [42 Gyeongsan](https://42gyeongsan.kr/ko/main.do) | `2024.02 — 2025.02` | 1기 본과정 |
+| [멋쟁이사자처럼 대학](https://likelion.university) | `2026.4 ~ ING` | 14기 아기사자 |
+| ... | ... |
+  
+  </td>
+  <td align="center" width="50%">
+
+**Achievements & Certificates**
+
+| Competition | Award | Category |
+|:---:|:---:|:---:|
+|2024-2 LINC 3.0 캡스톤디자인 경진대회| [우수상](https://github.com/user-attachments/assets/1529da5a-d1fb-489d-8b72-994438ade410) | 대회 |
+|2025 IT·공학대전 학생작품 경진대회 | [장려상](https://github.com/user-attachments/assets/b091e997-6b09-4df9-b71e-1c87718fdbc4) | 대회 |
+|2025 영남일보 허깅페이스 경진대회 | [대구지역 참가](https://github.com/user-attachments/assets/0c26de27-e8b5-4a7e-a9b4-d481f1a9d359) | 해커톤 | | 해커톤 |
+|제4회 2026 블레이버스 MVP 개발 해커톤 | [서울 본선 진출](https://github.com/user-attachments/assets/85695049-9aba-42b2-9c18-dd8234bb09ff) | 해커톤 |
+  </tr>
+</table>
+
+<br/>
 
 ### `stack`
 
