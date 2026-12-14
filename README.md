@@ -33,7 +33,7 @@
 | | 42 Gyeongsan 1기 본과정 | `2024.02 – 2025.02` |
 | 🏆 **Awards** | LINC 3.0 캡스톤디자인 경진대회 [우수상](https://github.com/user-attachments/assets/1529da5a-d1fb-489d-8b72-994438ade410) | `2024` |
 | | IT·공학대전 학생작품 경진대회 [장려상](https://github.com/user-attachments/assets/b091e997-6b09-4df9-b71e-1c87718fdbc4) | `2025` |
-| | 블레이버스 MVP 개발 해커톤 [본선 진출](https://github.com/user-attachments/assets/85695049-9aba-42b2-9c18-dd8234bb09ff) | `2026` |
+| | 블레이버스 MVP 개발 해커톤 [서울 본선 진출 · 최종 발표](https://github.com/user-attachments/assets/85695049-9aba-42b2-9c18-dd8234bb09ff) | `2026` |
 
 ### `stack`
 
