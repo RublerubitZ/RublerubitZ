@@ -16,18 +16,14 @@
 
 ### `projects`
 
-| Project | Role | Stack | Period |
-|:---|:---|:---|:---|
-| 🏫 [**DUING**](https://github.com/RublerubitZ/duing) · [duings.com](https://www.duings.com) | Backend · Infra (메인 개발자) | `Spring Boot` `PostgreSQL` `Docker` `GitHub Actions` | 2026.05 – 현재 |
-| 📚 [**SEOLSTUDY**](https://github.com/RublerubitZ/semicolon) | Backend · DB·Infra | `Express` `Prisma` `PostgreSQL` `Railway` | 2026.02 |
-| 🔍 [**먹어볼래**](https://github.com/RublerubitZ/Mukablorae) | Backend · 모델 서빙 API (Full-Stack) | `FastAPI` `KoBERT` `KoBART` | 2025.03 – 2025.09 |
-| 😋 [**WAGUWAGU**](https://github.com/RublerubitZ/capstone_ers) | Backend · ML 서빙 | `FastAPI` `KoBERT` `CBF·NCF` | 2024.09 – 2024.12 |
+| Project | Role | Stack |
+|:---|:---|:---|
+| 🏫 [**DUING**](https://github.com/RublerubitZ/duing) · [duings.com](https://www.duings.com)<br><sub>2026.05 – 현재</sub> | Backend · Infra (메인 개발자) | `Spring Boot` `PostgreSQL` `Docker` `GitHub Actions` |
+| 📚 [**SEOLSTUDY**](https://github.com/RublerubitZ/semicolon)<br><sub>2026.02</sub> | Backend · DB·Infra | `Express` `Prisma` `PostgreSQL` `Railway` |
+| 🔍 [**먹어볼래**](https://github.com/RublerubitZ/Mukablorae)<br><sub>2025.03 – 2025.09</sub> | Backend · 모델 서빙 API (Full-Stack) | `FastAPI` `KoBERT` `KoBART` |
+| 😋 [**WAGUWAGU**](https://github.com/RublerubitZ/capstone_ers)<br><sub>2024.09 – 2024.12</sub> | Backend · ML 서빙 | `FastAPI` `KoBERT` `CBF·NCF` |
 
 ### `about`
-
-<table>
-  <tr>
-    <td valign="top" width="50%">
 
 **🏫 Education**
 
@@ -36,19 +32,12 @@
 | [대구대학교 AI학과](https://www.daegu.ac.kr/main) | `2020.02 – 2027.02` | 졸업 예정 |
 | [치체스터 컬리지](https://www.chichester.ac.uk) | `2025.09 – 2025.12` | 어학연수 |
 
-  </td>
-  <td valign="top" width="50%">
-
 **👷 Experience**
 
 | 기관 | 기간 | 비고 |
 |:---|:---|:---|
 | [멋쟁이사자처럼 대학](https://likelion.university) | `2026.04 – 현재` | 14기 아기사자 |
 | [42 Gyeongsan](https://42gyeongsan.kr/ko/main.do) | `2024.02 – 2025.02` | 1기 본과정 |
-
-  </td>
-  </tr>
-</table>
 
 **🏆 Achievements**
 
