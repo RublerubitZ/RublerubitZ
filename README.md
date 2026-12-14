@@ -23,6 +23,8 @@
 | 🔍 [**먹어볼래**](https://github.com/RublerubitZ/Mukablorae) | Backend · 모델 서빙 API (Full-Stack) | `FastAPI` `KoBERT` `KoBART` | 2025.03 – 2025.09 |
 | 😋 [**WAGUWAGU**](https://github.com/RublerubitZ/capstone_ers) | Backend · ML 서빙 | `FastAPI` `KoBERT` `CBF·NCF` | 2024.09 – 2024.12 |
 
+> ⚡ **DUING 성능 개선 (PR 측정값)** — CI 테스트 빌드 9분 → 27초 · 요청당 쿼리 41 → 1 · 크롤러 주기당 SQL 633 → 50 · 동시 요청 DB 조회 30 → 1
+
 ### `about`
 
 | 🏫 Education | 👷 Experience | 🏆 Awards |
